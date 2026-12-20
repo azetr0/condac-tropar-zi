@@ -1,0 +1,91 @@
+{
+ "zi": "01-24",
+ "pomeniri": [
+  "Sfânta Cuvioasă Xenia din Roma",
+  "Sfânta Xenia din Petersburg",
+  "Duminica a 31-a după Rusalii"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "rand"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfintei Cuvioase Xenia",
+   "glas": 8,
+   "podobie": "",
+   "text": "Întru tine, maică, cu osârdie s-a mântuit cel după chip; că, luând crucea, ai urmat lui Hristos; și lucrând, ai învățat să nu se uite la trup, căci este trecător; ci, să poarte grijă de suflet, de lucrul cel nemuritor. Pentru aceasta și cu îngerii împreună se bucură, Preacuvioasă Maică Xenia, duhul tău.",
+   "sursa": "https://doxologia.ro/troparul-sfintei-cuvioase-xenia",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfintei Cuvioase Xenia",
+   "glas": 2,
+   "podobie": "Cu curgerile sângiurilor…",
+   "text": "Pomenirea ta cea minunată, Sfântă Preacuvioasă Xenia, săvârșind-o noi, cei ce te cinstim pe tine cu dragoste, lăudăm pe Hristos, Cel Ce ți-a dat ție întru toate putere de tămăduire; pe Acela totdeauna roagă-L pentru noi toți.",
+   "sursa": "https://doxologia.ro/condacul-sfintei-cuvioase-xenia",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfintei Cuvioase Xenia din Sankt Petersburg",
+   "glas": 7,
+   "podobie": "",
+   "text": "Iubind sărăcia lui Hristos, acum te îndulcești de ospățul cel veșnic; cu nebunia cea părută ai rușinat nebunia acestei lumi, prin smerenia Crucii ai primit puterea lui Dumnezeu. Pentru aceasta, dobândind darul ajutorării prin minuni, fericită Xenia, roagă pe Hristos Dumnezeu să ne izbăvească prin pocăință de tot răul.",
+   "sursa": "https://doxologia.ro/troparul-sfintei-cuvioase-xenia-din-sankt-petersburg",
+   "principal": false
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfintei Cuvioase Xenia din Sankt Petersburg",
+   "glas": 3,
+   "podobie": "",
+   "text": "Luminat saltă astăzi cetatea lui Petru, că mulțimea celor scârbiți află mângâieri, nădăjduind la rugăciunile tale, fericită Xenia, că tu ești lauda și întărirea acestei cetăți",
+   "sursa": "https://doxologia.ro/condacul-sfintei-cuvioase-xenia-din-sankt-petersburg",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernia mică, se pun toate din Octoih.",
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma întâi. La Doamne, strigat-am..., se pun Stihirile pe 10: 7 ale Învierii (din Octoih), glas 1, și 3 ale Sfintei, Slavă..., Și acum..., a Născătoarei de Dumnezeu – a Învierii, Dogmatica, glasul 1, apoi Vohodul și Prochimenul: Domnul a împărățit... La Litie Stihiri ale hramului. Stihoavna toată din Octoih. Dacă se face binecuvântarea pâinilor se pune Născătoare de Dumnezeu Fecioară... (de trei ori), iar, dacă nu se face, cântăm: Troparul Învierii, glas 1, Slavă..., al Sfintei, glas 8: Întru tine, Maică..., Și acum..., al Născătoarei de Dumnezeu – al Învierii, același glas, și Otpustul mare: Cel ce a înviat din morți..."
+  ],
+  "utrenie": [
+   "La Utrenie (duminică dimineață), la Dumnezeu este Domnul..., se cântă Troparul Învierii (de două ori), Slavă..., al Sfintei, Și acum..., al Născătoarei de Dumnezeu – al Învierii, glas 8. Sedelnele Învierii (din Octoih), Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, Antifoanele și Prochimenul glasului de rând; Evanghelia I a Învierii (Matei 28: 16-20), Învierea lui Hristos văzând..., Psalmul 50, și celelalte ale Duminicii. La Canoane, se pun Canoanele toate din Octoih, pe 10, apoi Canonul Sfintei, pe 4. Catavasiile: Pământul cel roditor de adâncime... Cat. 1+3 … După Cântarea a 3-a, se pun Condacul și Icosul Sfintei (vezi după Cântarea a 6-a), Sedealna Sfintei, Slavă..., Și acum..., a Născătoarei. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Învierii, și Sinaxarul din Minei. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Sfânt este Domnul..., apoi Luminânda I a Învierii, glas 2, Slavă..., a Sfintei, glas 2, Și acum..., a Născătoarei de Dumnezeu – a Învierii (întâia). La Laude, se pun Stihirile Învierii, glas 1, pe 8, din Octoih, Slavă..., Stihira I a Evangheliei (Voscreasna), Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii, glas 4: Astăzi mântuire..., Ecteniile și Otpustul."
+  ],
+  "vecernieStrana": [
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma întâi. La Doamne, strigat-am..., se pun Stihirile pe 10: 7 ale Învierii (din Octoih), glas 1, și 3 ale Sfintei, Slavă..., Și acum..., a Născătoarei de Dumnezeu – a Învierii, Dogmatica, glasul 1, apoi Vohodul și Prochimenul: Domnul a împărățit... La Litie Stihiri ale hramului. Stihoavna toată din Octoih. Dacă se face binecuvântarea pâinilor se pune Născătoare de Dumnezeu Fecioară... (de trei ori), iar, dacă nu se face, cântăm: Troparul Învierii, glas 1, Slavă..., al Sfintei, glas 8: Întru tine, Maică..., Și acum..., al Născătoarei de Dumnezeu – al Învierii, același glas. Ectenia întreită.",
+   "# După Ectenia întreită (Vecernia mare de sâmbătă seara):",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "# Otpustul:",
+   "Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru, pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "# Pavecernița mică:",
+   "Veniți să ne închinăm…",
+   "# Psalmii 50, 69 și 142",
+   "# Doxologia mică și Crezul",
+   "# Aici încep canoanele din Utrenie (mutate aici): Canonul Născătoarei de Dumnezeu (din Octoih, pe glasul de rând) și Canonul sfinților de duminică:",
+   "La Canoane, se pun Canoanele toate din Octoih, pe 10, apoi Canonul Sfintei, pe 4.",
+   "# După canoane:",
+   "Cuvine-se cu adevărat…",
+   "Troparul Învierii.",
+   "Troparul Sfântului zilei.",
+   "Condacul Învierii.",
+   "Aici se pune Condacul Sfântului.",
+   "# Rugăciunile de seară",
+   "# Otpustul cel Mare"
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Învierii (de două ori), Slavă..., al Sfintei, Și acum..., al Născătoarei de Dumnezeu – al Învierii. Sedelnele Învierii (din Octoih), Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, Antifoanele și Prochimenul; Evanghelia I a Învierii (Matei 28: 16-20), Învierea lui Hristos văzând..., Psalmul 50, și celelalte ale Duminicii. Catavasiile: Pământul cel roditor de adâncime... Cat. 1+3 … După Cântarea a 3-a, se pun Condacul și Icosul Sfintei (vezi după Cântarea a 6-a), Sedealna Sfintei, Slavă..., Și acum..., a Născătoarei. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Învierii, și Sinaxarul din Minei. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Sfânt este Domnul..., apoi Luminânda I a Învierii, Slavă..., a Sfintei, Și acum..., a Născătoarei de Dumnezeu – a Învierii (întâia). La Laude, se pun Stihirile Învierii, pe 8, din Octoih, Slavă..., Stihira I a Evangheliei (Voscreasna), Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii: Astăzi mântuire..., Ecteniile și Otpustul."
+  ]
+ }
+}

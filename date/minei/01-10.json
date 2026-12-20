@@ -1,0 +1,151 @@
+{
+ "zi": "01-10",
+ "pomeniri": [
+  "✝) Sfântul Cuvios Antipa de la Calapodești",
+  "Sfântul Ierarh Grigorie, Episcopul Nyssei",
+  "Sfântul Ierarh Dometian, Episcopul Melitinei",
+  "Duminica după Botezul Domnului"
+ ],
+ "cruce": "neagra",
+ "slujba": {
+  "fel": "polieleu"
+ },
+ "nascatoare": {
+  "fel": "fara"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Ierarh Grigorie, Episcopul Nissei",
+   "glas": 4,
+   "podobie": "",
+   "text": "Dumnezeul părinților noștri Care faci pururea cu noi după blândețile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace îndreptează viața noastră.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-ierarh-grigorie-episcopul-nissei",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Cuvios Antipa de la Calapodești",
+   "glas": 5,
+   "podobie": "",
+   "text": "Peste pământ arcuindu-te ca un curcubeu, ai ajuns din Sfântul Munte în Athosul de la miazănoapte, Valaam. O, Sfinte Părinte Antipa, mult lăudatule, asemenea mult minunaților bătrâni ai Moldovei te-ai făcut; și acum, locuind în slava cerescului Valaam, roagă-L pe Hristos Dumnezeul nostru să ne povățuiască pe calea îngerească.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-cuvios-antipa-de-la-calapodesti",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Tropar la Praznicul Botezului Domnului",
+   "glas": 1,
+   "podobie": "",
+   "text": "În Iordan botezându-Te Tu, Doamne, închinarea Treimii S-a arătat. Că glasul Părintelui a mărturisit Ție, Fiu iubit pe Tine numindu-Te; și Duhul, în chip de porumbel, a adeverit întărirea Cuvântului, Cel ce Te-ai arătat, Hristoase Dumnezeule și lumea ai luminat, slavă Ție.",
+   "sursa": "https://doxologia.ro/tropar-la-praznicul-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Cuvios Antipa de la Calapodești",
+   "glas": 4,
+   "podobie": "",
+   "text": "Din frământătura ostenelilor înmuiate cu lacrimile milostivirii tale, ai dospit rugăciunea cea mult roditoare, Părintele nostru Antipa. Adu-ți aminte și de neamul nostru din care ai odrăslit, Preafericite, și ocrotește patria ta cu mijlocirile tale către Dumnezeu, ca să-ți cântăm ție: Bucură-te, odrasla Moldovei, iubitorule de pustnicie!",
+   "sursa": "https://doxologia.ro/condacul-sfantului-cuvios-antipa-de-la-calapodesti",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Ierarh Grigorie, Episcopul Nissei",
+   "glas": 2,
+   "podobie": "Pe cea întru rugăciuni…",
+   "text": "Insuflatul de Dumnezeu ierarh al Bisericii și cinstitul scriitor de cântări al înțelepciunii, mintea cea priveghetoare a Nissei, Sfântul Grigorie, dănțuind și desfătându-se cu îngerii întru Dumnezeiasca Lumină, se roagă neîncetat pentru noi toți.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-ierarh-grigorie-episcopul-nissei",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Praznicul Botezului Domnului",
+   "glas": 4,
+   "podobie": "",
+   "text": "Arătatu-Te-ai astăzi lumii și Lumina Ta, Doamne, s-a însemnat peste noi, care cu cunoștință Te lăudăm. Venit-ai și Te-ai arătat, Lumina Cea Neapropiată.",
+   "sursa": "https://doxologia.ro/condac-la-praznicul-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Cuvios Antipa de la Calapodești",
+   "glas": 3,
+   "podobie": "",
+   "text": "Povățuitor preaînțelept al călugărilor și înger pământesc te-ai arătat, Sfinte Cuvioase Părinte Antipa, înfrângându-ți trupul cu nepătimirea și luminând inimile credincioșilor cu strălucirea virtuților tale. Pentru aceasta te-ai făcut locaș preacinstit al Sfântului Duh și în ceruri ai aflat plata ostenelilor tale de la Dumnezeu, pe Care roagă-L să ne dăruiască nouă mare milă.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-cuvios-antipa-de-la-calapodesti-0",
+   "principal": false
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfinților din familia Sfântului Vasile cel Mare",
+   "glas": 4,
+   "podobie": "",
+   "text": "Pe Ierarhii lui Hristos: Marele Vasile, Grigorie al Nyssei și Petru al Sevastiei, pe nevoitorul Navcratie și pe Cuvioasa Macrina, împreună cu părinții lor, Vasile și Emilia, și cu bunica Macrina, în cântări să-i lăudăm, săvârșind sfântă prăznuirea lor.",
+   "sursa": "https://doxologia.ro/troparul-sfintilor-din-familia-sfantului-vasile-cel-mare",
+   "principal": false
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Ierarh Grigorie, Episcopul Nissei",
+   "glas": 1,
+   "podobie": "Ceata îngerească…",
+   "text": "Cu ochiul sufletului priveghind, ierarhe, te-ai arătat lumii ca un păstor priveghetor și cu toiagul înțelepciunii tale, preafericite cuvioase, ai alungat pe toți rău voitorii credinței, ca pe niște lupi, păzindu-ți turma nevătămată, Preaînțelepte Părinte Grigorie.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-ierarh-grigorie-episcopul-nissei-0",
+   "principal": false
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfinților din familia Sfântului Vasile cel Mare",
+   "glas": 8,
+   "podobie": "Apărătoare Doamnă…",
+   "text": "Pe marii Ierarhi Vasile al Cezareei, Grigorie al Nyssei și Petru al Sevastiei, pe părinții lor Vasile și Emilia, pe Cuviosul Navcratie, pe Macrina, lauda fecioarelor, și pe Macrina cea bătrână să-i cinstim întru cântări, grăind: Bucură-te, familie iubitoare de sfințenie!",
+   "sursa": "https://doxologia.ro/condacul-sfintilor-din-familia-sfantului-vasile-cel-mare",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "Slujba Sf. Ier. Dometian se va citi la Pavecerniță, întrucât vom săvârși Slujba Sfinților Grigorie de Nyssa și Antipa de la Calapodești, cu Polieleu, împreună cu cea a Învierii și a Praznicului, astfel:",
+   "La Vecernia mică (sâmbătă seară), la Doamne, strigat-am..., se pun Stihirile Învierii din Octoih, glas 7, după rânduială, Slavă..., Și acum..., din Octoih. La Stihoavnă, se pun Stihirile din Octoih, Slavă..., Și acum..., a Praznicului, glas 4: Cutremuratu-s-a mâna Botezătorului... (de la Vecernia din Minei). După: Acum slobozește..., Troparul Învierii, Slavă..., Și acum..., al Praznicului, Ectenia întreită scurtă și Otpustul mic.",
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma toată. La Doamne, strigat-am..., se pun Stihirile pe 10: 3 ale Învierii (din Octoih), glas 7, apoi 3 ale Sfântului Grigorie și 4 ale Sfântului Antipa, Slavă..., a Sfântului Antipa, glas 5, Și acum..., Dogmatica, glas 7, apoi Vohodul cu cădelnița, Prochimenul zilei: Domnul a împărățit..., și cele 3 Paremii ale Cuviosului Antipa, din Minei. La Litie: o stihiră a hramului, apoi cele ale Sfântului Antipa, Slavă..., a Cuviosului Antipa, glas 5, Și acum..., a Praznicului, glas 8: Doamne, vrând să plinești... La Stihoavnă, se pun Stihirile Învierii din Octoih, glas 7, Slavă..., a Sfântului Grigorie, glas 4: Viață dumnezeiască izbutind..., Și acum..., a Praznicului, același glas: Pe Tine, Cel ce cu Duh și cu foc... La binecuvântarea pâinilor: Născătoare de Dumnezeu, Fecioară... (de două ori) și al Praznicului Botezului Domnului (o dată) (Unde se face Litie în cinstea Cuviosului Antipa, se cântă Troparul: Născătoare de Dumnezeu, Fecioară... (o dată), al Cuviosului (o dată) și al Praznicului (o dată). Menționăm aici că Tipicul Mare nu pune troparul Sfântului la binecuvântarea pâinilor, decât dacă Sfântul are Priveghere (întrucât în practica monahală numai în cadrul Privegherii se face Litie și binecuvântarea pâinilor).). Iar dacă nu se face binecuvântarea pâinilor, punem: Troparul Învierii, glas 6, al Sfântului Grigorie, Slavă..., al Sfântului Antipa, Și acum..., al Praznicului, și Otpustul."
+  ],
+  "utrenie": [
+   "La Utrenie (duminică dimineață), la Dumnezeu este Domnul..., se cântă Troparul Învierii (o dată), al Sfântului Grigorie, Slavă..., al Sfântului Antipa, Și acum..., al Praznicului. Sedelnele Învierii (din Octoih), Polieleul (Robii Domnului...), cu Mărimurile Cuviosului Antipa (fără Slavă...), apoi îndată Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, și Sedelnele Sfântului Antipa. Antifoanele glasului de rând, Prochimenul și Evanghelia a 10-a a Învierii (Ioan 21: 1-14), Învierea lui Hristos văzând..., Psalmul 50, și Stihira Învierii. Canoanele pe 14: al Învierii, al glasului de rând, cu Irmosul, pe 3, apoi primul Canon al Praznicului, pe 3, Canonul Sfântului Grigorie, pe 4 și Canonul Cuviosului Antipa, pe 4. Catavasiile Praznicului: Adâncul l-a descoperit... După Cântarea a 3-a se pun Condacul și Icosul Sfântului Antipa, (vezi la Cântarea a 6-a), Condacul și Icosul Sfântului Grigorie (vezi la Cântarea a 6-a), Sedealna Cuviosului Antipa, altă Sedealnă a Cuviosului Antipa, Slavă..., a Sfântului Grigorie, Și acum..., a Praznicului. După Cântarea a 6-a, se pun Condacul și Icosul Învierii, și Sinaxarul din Minei (două ale Sfinților). După Cântarea a 9-a, se pune Sfânt este Domnul..., Luminânda a 10-a a Învierii, Luminânda Cuviosului Antipa, glas 3, Slavă..., a Sfântului Grigorie, același glas, Și acum..., a Praznicului, glas 2. La Laude, se pun Stihirile pe 8: 4 ale Învierii (din Octoih), ale glasului de rând, și 4 din Minei (ale Cuviosului Antipa, ultimele două cu stihurile Cuviosului de la Stihoavna Vecerniei), Slavă..., Stihira Evangheliei (Voscreasna) a 10-a, Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii, glas 8: Înviat-ai din mormânt..., Ecteniile și Otpustul."
+  ],
+  "vecernieStrana": [
+   "Slujba Sf. Ier. Dometian se va citi la Pavecerniță, întrucât vom săvârși Slujba Sfinților Grigorie de Nyssa și Antipa de la Calapodești, cu Polieleu, împreună cu cea a Învierii și a Praznicului, astfel:",
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma toată. La Doamne, strigat-am..., se pun Stihirile pe 10: 7 ale Învierii, glas 7, din Octoih, și 3 din Minei (ale Sfântului Antipa), Slavă..., a Sfântului Antipa, glas 5, Și acum..., Dogmatica, glas 7, apoi Vohodul cu cădelnița, Prochimenul zilei: Domnul a împărățit..., și cele 3 Paremii ale Cuviosului Antipa, din Minei. La Litie: o stihiră a hramului, apoi cele ale Sfântului Antipa, Slavă..., a Cuviosului Antipa, glas 5, Și acum..., a Praznicului, glas 8: Doamne, vrând să plinești... La Stihoavnă, se pun Stihirile Învierii din Octoih, glas 7, Slavă..., a Sfântului Grigorie, glas 4: Viață dumnezeiască izbutind..., Și acum..., a Praznicului, același glas: Pe Tine, Cel ce cu Duh și cu foc... La binecuvântarea pâinilor: Născătoare de Dumnezeu, Fecioară... (de două ori) și al Praznicului Botezului Domnului (o dată) (Unde se face Litie în cinstea Cuviosului Antipa, se cântă Troparul: Născătoare de Dumnezeu, Fecioară... (o dată), al Cuviosului (o dată) și al Praznicului (o dată). Menționăm aici că Tipicul Mare nu pune troparul Sfântului la binecuvântarea pâinilor, decât dacă Sfântul are Priveghere (întrucât în practica monahală numai în cadrul Privegherii se face Litie și binecuvântarea pâinilor).). Iar dacă nu se face binecuvântarea pâinilor, punem: Troparul Învierii, glas 6, al Sfântului Grigorie, Slavă..., al Sfântului Antipa, Și acum..., al Praznicului. Ectenia întreită.",
+   "# După Ectenia întreită (Vecernia mare de sâmbătă seara):",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "# Otpustul:",
+   "Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru, pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "# Pavecernița mică:",
+   "Veniți să ne închinăm…",
+   "# Psalmii 50, 69 și 142",
+   "# Doxologia mică și Crezul",
+   "# Aici încep canoanele din Utrenie (mutate aici): Canonul Născătoarei de Dumnezeu (din Octoih, pe glasul de rând) și Canonul sfinților de duminică:",
+   "Canoanele pe 14: al Învierii, al glasului de rând, cu Irmosul, pe 3, apoi primul Canon al Praznicului, pe 3, Canonul Sfântului Grigorie, pe 4 și Canonul Cuviosului Antipa, pe 4.",
+   "# După canoane:",
+   "Cuvine-se cu adevărat…",
+   "Troparul Învierii.",
+   "Troparul Praznicului.",
+   "Condacul Învierii.",
+   "Aici se pune Condacul Praznicului.",
+   "# Rugăciunile de seară",
+   "# Otpustul cel Mare"
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Învierii (o dată), al Sfântului Grigorie, Slavă..., al Sfântului Antipa, Și acum..., al Praznicului. Sedelnele Învierii (din Octoih), Polieleul (Robii Domnului...), cu Mărimurile Cuviosului Antipa (fără Slavă...), apoi îndată Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, și Sedelnele Sfântului Antipa. Antifoanele, Prochimenul și Evanghelia a 10-a a Învierii (Ioan 21: 1-14), Învierea lui Hristos văzând..., Psalmul 50, și Stihira Învierii. Catavasiile Praznicului: Adâncul l-a descoperit... După Cântarea a 3-a se pun Condacul Praznicului, apoi Condacul și Icosul Sfântului Antipa, (vezi la Cântarea a 6-a), Condacul și Icosul Sfântului Grigorie (vezi la Cântarea a 6-a), Sedealna Cuviosului Antipa, altă Sedealnă a Cuviosului Antipa, Slavă..., a Sfântului Grigorie, Și acum..., a Praznicului. După Cântarea a 6-a, se pun Condacul Praznicului, apoi Condacul și Icosul Învierii, și Sinaxarul din Minei (două ale Sfinților). După Cântarea a 9-a, se pune Sfânt este Domnul..., Luminânda a 10-a a Învierii, Luminânda Cuviosului Antipa, Slavă..., a Sfântului Grigorie, același glas, Și acum..., a Praznicului. La Laude, se pun Stihirile pe 8: 4 ale Învierii (din Octoih), ale, și 4 din Minei (ale Cuviosului Antipa, ultimele două cu stihurile Cuviosului de la Stihoavna Vecerniei), Slavă..., Stihira Evangheliei (Voscreasna) a 10-a, Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii: Înviat-ai din mormânt..., Ecteniile și Otpustul."
+  ]
+ }
+}

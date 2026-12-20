@@ -1,0 +1,103 @@
+{
+ "zi": "01-16",
+ "pomeniri": [
+  "Cinstirea lanțului Sfântului Apostol Petru",
+  "Sfântul Mucenic Danact citețul"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "rand"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Tropar la Sărbătoarea Cinstirii lanțului Sfântul Apostol Petru",
+   "glas": 4,
+   "podobie": "",
+   "text": "Roma nepărăsind, la noi ai venit prin cinstitele lanțuri ce ai purtat, întâistătătorule pe scaunul Apostolilor. Pe care cu credință cinstindu-le, te rugăm: cu ale tale rugăciuni către Dumnezeu, dăruiește nouă mare milă.",
+   "sursa": "https://doxologia.ro/tropar-la-sarbatoarea-cinstirii-lantului-sfantul-apostol-petru",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Sărbătoarea Cinstirii lanțului Sfântul Apostol Petru",
+   "glas": 2,
+   "podobie": "Cele de sus căutând…",
+   "text": "Piatra Hristos pe piatra credinței, pe întâiul șezător pe scaunul ucenicilor,îl preamărește luminat. Căci cheamă pe toți să prăznuiască, Apostole, minunile cinstitului tău lanț și împarte iertare de greșeli.",
+   "sursa": "https://doxologia.ro/condac-la-sarbatoarea-cinstirii-lantului-sfantul-apostol-petru",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Sărbătoarea Cinstirii lanțului Sfântul Apostol Petru",
+   "glas": 2,
+   "podobie": "Pe cea întru rugăciune…",
+   "text": "Pe cel întâistătător între Apostoli, pe Dumnezeiescul ucenic al adevărului, pe Marele Petru, să-l lăudăm și lanțul lui să-l sărutăm cu credință, dezlegare de greșeli dobândind.",
+   "sursa": "https://doxologia.ro/condac-la-sarbatoarea-cinstirii-lantului-sfantul-apostol-petru-0",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernie (vineri seara), după Psalmul 103, Catisma de rând. La Doamne, strigat-am..., Stihirile pe 6, din Minei, glas 4, Slavă..., din Minei, Și acum..., Dogmatica glasului 7, glas care se încheie. Stihoavna toată din Minei, punând la Și acum..., a Născătoarei, tot din Minei. După Tatăl nostru..., Troparul, glas 4: Roma nepărăsind..., Slavă..., Și acum..., al Născătoarei – al Învierii, glas 7; Ectenia întreită și Otpustul mare: Hristos, adevăratul nostru Dumnezeu..."
+  ],
+  "utrenie": [
+   "La Utrenie (sâmbătă dimineața), la Dumnezeu este Domnul..., se cântă Troparul Apostolului, glas 4 (de două ori), Slavă..., Și acum..., al Născătoarei de Dumnezeu – al Învierii, glas 4. După obișnuitele Catisme, Sedelnele din Octoih; Psalmul 50. Canoanele pe 14: primul al Apostolului, cu Irmosul, pe 6, al doilea al Apostolului, pe 4, și al Tuturor Sfinților, din Octoih, pe 4. Cat. 1+3 … După Cântarea a 3-a, se pune Condacul, apoi Sedealna, Slavă..., altă Sedealnă a Apostolului, Și acum..., a Născătoarei de Dumnezeu. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Apostolului, și Sinaxarul. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Luminânda Apostolului, glas 2, altă Luminândă a Apostolului, asemenea, Slavă..., a zilei din Octoih (prima), Și acum..., a Născătoarei de Dumnezeu, tot din Octoih. La Laude, se pun Stihirile Apostolului pe 4, Slavă..., a Apostolului, Și acum..., a Născătoarei de Dumnezeu. Doxologia zilelor de rând (citită). La Stihoavnă, se pun Stihirile din Octoih (primele trei de la Laude, fiindcă cele de la Stihoavnă sunt ale morților), cu stihurile obișnuite Slavă..., a Apostolului, din Minei, Și acum..., a Născătoarei de Dumnezeu, din Minei. După: Bine este a ne mărturisi Domnului..., Troparul Apostolului, glas 4, Slavă..., Și acum..., al Născătoarei de Dumnezeu, glas 4 (la sfârșitul Mineiului, sâmbătă la sfârșitul Utreniei), Ectenia și Otpustul."
+  ],
+  "vecernieStrana": [
+   "La Vecernie (vineri seara), după Psalmul 103, Catisma de rând. La Doamne, strigat-am..., Stihirile pe 6, din Minei, glas 4, Slavă..., din Minei, Și acum..., Dogmatica glasului 7, glas care se încheie. Stihoavna toată din Minei, punând la Și acum..., a Născătoarei, tot din Minei. După Tatăl nostru..., Troparul, glas 4: Roma nepărăsind..., Slavă..., Și acum..., al Născătoarei – al Învierii, glas 7; Ectenia întreită.",
+   "# După Ectenia întreită:",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "Hristos, Adevăratul Dumnezeul nostru (duminica se începe cu: „Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru…”), pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Veniți să ne închinăm…",
+   "# Psalmul 50",
+   "# Pavecernița mică, până la „Cred într-Unul Dumnezeu…”",
+   "# Aici încep canoanele din Utrenie (mutate aici):",
+   "Canoanele pe 14: primul al Apostolului, cu Irmosul, pe 6, al doilea al Apostolului, pe 4, și al Tuturor Sfinților, din Octoih, pe 4.",
+   "# După canoane ne întoarcem la Pavecernița mică și continuăm de unde am rămas:",
+   "Cuvine-se cu adevărat…",
+   "Sfinte Dumnezeule…",
+   "Preasfântă Treime…",
+   "Tatăl nostru…",
+   "Troparul Sfântului zilei.",
+   "# Din nou la Pavecernița mică (vinerea diferit):",
+   "Dumnezeul părinților noștri, Care faci pururea cu noi după blândețile Tale, nu depărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace ocârmuiește viața noastră.",
+   "Cu sângiurile mucenicilor Tăi celor din toată lumea, ca și cu o porfiră și vison Biserica Ta fiind împodobită, printr-înșii strigă către Tine, Hristoase Dumnezeule: Poporului Tău trimite-i îndurările Tale, pace obștii Tale dăruiește și sufletelor noastre mare milă.",
+   "Slavă…",
+   "Cu sfinții odihnește, Hristoase, sufletele adormiților robilor Tăi, unde nu este durere, nici întristare, nici suspin, ci viață fără de sfârșit.",
+   "Și acum…",
+   "Pentru rugăciunile tuturor sfinților, Doamne, și ale Născătoarei de Dumnezeu, pacea Ta dă-ne-o nouă și ne miluiește pe noi, ca un Îndurat.",
+   "Aici se pune Condacul Sfântului.",
+   "# Sărim la pagina 32 (Miezonoptica zilelor de rând):",
+   "Doamne, miluiește (de 40 de ori).",
+   "Cel ce în toată vremea…",
+   "Doamne, miluiește (de trei ori). Slavă… Și acum…",
+   "Ceea ce ești mai cinstită…",
+   "Întru numele Domnului, binecuvântează, Părinte!",
+   "Dumnezeule, milostivește-Te…",
+   "# Sărim la Pavecernița mare (pagina 187):",
+   "# Rugăciune de cerere către Preasfânta Născătoare de Dumnezeu:",
+   "Nepătată, neîntinată…",
+   "# Rugăciune către Domnul nostru Iisus Hristos:",
+   "Și ne dă nouă…",
+   "# Rugăciunea Sfântului Ioanichie:",
+   "Nădejdea mea este Tatăl…",
+   "Toată nădejdea mea…",
+   "# Sărim la sfârșitul Miezonopticii zilelor de rând (pagina 38):",
+   "Miluiește-ne pe noi…",
+   "# Până la sfârșit:",
+   "Ectenia, otpustul mic, ectenia."
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Apostolului, Slavă..., Și acum..., al Născătoarei de Dumnezeu – al Învierii. După obișnuitele Catisme, Sedelnele din Octoih; Psalmul 50. Cat. 1+3 … După Cântarea a 3-a, se pune Condacul, apoi Sedealna, Slavă..., altă Sedealnă a Apostolului, Și acum..., a Născătoarei de Dumnezeu. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Apostolului, și Sinaxarul. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Luminânda Apostolului, altă Luminândă a Apostolului, asemenea, Slavă..., a zilei din Octoih (prima), Și acum..., a Născătoarei de Dumnezeu, tot din Octoih. La Laude, se pun Stihirile Apostolului pe 4, Slavă..., a Apostolului, Și acum..., a Născătoarei de Dumnezeu. Doxologia zilelor de rând (citită). La Stihoavnă, se pun Stihirile din Octoih (primele trei de la Laude, fiindcă cele de la Stihoavnă sunt ale morților), cu stihurile obișnuite Slavă..., a Apostolului, din Minei, Și acum..., a Născătoarei de Dumnezeu, din Minei. După: Bine este a ne mărturisi Domnului..., Troparul Apostolului, Slavă..., Și acum..., al Născătoarei de Dumnezeu, Ectenia și Otpustul."
+  ]
+ }
+}

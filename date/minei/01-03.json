@@ -1,0 +1,121 @@
+{
+ "zi": "01-03",
+ "pomeniri": [
+  "Sfântul Proroc Maleahi",
+  "Sfântul Mucenic Gordie",
+  "Duminica dinaintea Botezului Domnului"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "rand"
+ },
+ "nascatoare": {
+  "fel": "fara"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Proroc Maleahi",
+   "glas": 2,
+   "podobie": "",
+   "text": "Pomenirea prorocului Tău Maleahi prăznuind, Doamne, printr-însul Te rugăm, mântuiește sufletele noastre.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-proroc-maleahi",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Mucenic Gordie",
+   "glas": 4,
+   "podobie": "",
+   "text": "Mucenicul Tău, Doamne, Gordie, întru nevoința sa, cununa nestricăciunii a dobândit de la Tine, Dumnezeul nostru; că având puterea Ta, pe chinuitori a învins; zdrobit-a și ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lui, mântuiește sufletele noastre, Hristoase Dumnezeule.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-mucenic-gordie",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Tropar la Praznicul Înainteprăznuirii Botezului Domnului",
+   "glas": 4,
+   "podobie": "",
+   "text": "Gătește-te Zabuloane, pune-te în rânduială Neftalime. Iordane, râule, oprește-te și săltând primește pe Stăpânul, Cel Ce vine să Se boteze. Bucură-te Adame, împreună cu strămoașa; nu vă ascundeți ca mai înainte în Rai. Că S-a arătat Cel Ce va văzut pe voi goi, ca să vă îmbrace în haina cea dintâi Hristos S-a arătat, vrând să înnoiască toată făptura.",
+   "sursa": "https://doxologia.ro/tropar-la-praznicul-inaintepraznuirii-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Proroc Maleahi",
+   "glas": 3,
+   "podobie": "Fecioara astăzi…",
+   "text": "Mare Prorocule Maleahi, plin fiind de înțelepciunea Dumnezeiască, cea mai presus de înțelepciune, ai arătat, ca un proroc, că Cel Ce din veac este Înțelepciunea lui Dumnezeu, are să petreacă cu toți cei de jos. Pentru aceasta te cinstim, săvârșind cu credință Dumnezeiasca ta pomenire.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-proroc-maleahi",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Mucenic Gordie",
+   "glas": 2,
+   "podobie": "Pe Născătoarea de Dumnezeu…",
+   "text": "Să lăudăm cu toții pe Încununatul Mucenic Gordie, ostașul cel nebiruit în lupte și neînfrânt în încercări, care ne-a strălucit cu adevărat, de la răsărit, ca o stea mare, Dumnezeiască podoabă a mucenicilor lui Hristos.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-mucenic-gordie",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Praznicul Înainteprăznuirii Botezului Domnului",
+   "glas": 4,
+   "podobie": "Arătatu-Te-ai astăzi…",
+   "text": "La apa Iordanului venind astăzi Domnul, a strigat către Ioan: nu te teme a Mă boteza; că am venit să mântuiesc pe Adam cel întâi zidit.",
+   "sursa": "https://doxologia.ro/condac-la-praznicul-inaintepraznuirii-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul de la Slavă de la Vecernia Mare a Slujbei aflării moaștelor Sfântului Mucenic Efrem cel Nou",
+   "glas": 4,
+   "podobie": "",
+   "text": "Pe cel ce odinioară în Muntele celor fără de prihană lui Hristos bine a plăcut și nouă cunoscut s-a făcut la aflarea sfintelor lui moaște, pe Efrem cel între cuvioși Mucenic, și între mucenici Cuvios, mulțimile ortodocșilor cu cântări să-l cinstim. Căci în cuvioasă nevoință și mucenicească luptă, cu dumnezeiască cuviință a voinicit. Și rușinând taberele vrăjmașilor celor văzuți și nevăzuți, cu mucenicească diademă de mâna Domnului a fost încununat și tuturor cere de la Domnul pace și dumnezeiască milă.",
+   "sursa": "https://doxologia.ro/troparul-de-la-slava-de-la-vecernia-mare-slujbei-aflarii-moastelor-sfantului-mucenic-efrem-cel-nou",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernia mică, se pun toate ale glasului din Octoih (fără ale Înainte-prăznuirii).",
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma toată. La Doamne, strigat-am..., se pun Stihirile pe 10: 4 ale Învierii (din Octoih), glas 6, și 6 din Minei (3 ale Prorocului și 3 ale Mucenicului), Slavă..., a Înainte-prăznuirii, glas 4: O, preaslăvită minune..., Și acum..., Dogmatica, glas 6. Vohod cu cădelnița, Lumină lină..., Prochimenul: Domnul a împărățit... La Litie, stihirile hramului (Rânduiala-model din 7 septembrie, din Tipicul Mare (duminică la Înainte-prăznuire) prevedea și cântarea stihirilor Stihoavnei, iar la Și acum..., a Înainte-prăznuirii (de la Stihoavna Utreniei), dar, după Tipicele grecești, această regulă nu se aplică aici, deoarece la Litie se pun totdeauna stihiri samoglasnice și nu podobnice, atât ca stihiri, cât și la Slavă..., și la Și acum... Or, pe 3 ianuarie nu mai avem nicio samoglasnică rămasă, ci numai podobnice.). La Stihoavnă, se pun Stihirile din Octoih, glas 6, Slavă..., Și acum..., a Înainte-prăznuirii, glas 5: Hristos, Dumnezeul nostru... La binecuvântarea pâinilor: Născătoare de Dumnezeu Fecioară... (de trei ori). Iar, dacă nu se face binecuvântarea pâinilor, punem Troparul Învierii, glas 6, și Troparul Prorocului, Slavă..., al Mucenicului, Și acum..., al Înainte-prăznuirii, glas 4: Gătește-te, Zabuloane..., (caută la Vecernie, pe 2 ianuarie). Otpustul mare: Cel ce a înviat din morți..."
+  ],
+  "utrenie": [
+   "La Utrenie (duminică dimineață), la Dumnezeu este Domnul..., se cântă Troparul Învierii (o dată), al Prorocului (o dată), Slavă..., al Mucenicului, Și acum..., al Înainte-prăznuirii. Sedelnele Învierii (din Octoih), Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, Antifoanele glasului de rând, Prochimenul și Evanghelia a 9-a a Învierii (Ioan 20: 19-31), Învierea lui Hristos văzând..., Psalmul 50, și Stihira Învierii. Canoanele pe 14: al Învierii, cu Irmosul pe 3 (fără al Născătoarei), al Înainte-prăznuirii, pe 3, și două ale Sfinților, pe 8. Catavasiile Praznicului: Adâncul l-a descoperit... După Cântarea a 3-a se pun Condacul și Icosul Înainte-prăznuirii (vezi la 2 ianuarie, după Cântarea a 3-a), Sedealna Prorocului, Slavă..., a Mucenicului, Și acum..., a Înainte-prăznuirii. După Cântarea a 6-a se pun Condacul și Icosul Învierii din Octoih, apoi Sinaxarul din Minei. După Cântarea a 8-a se cântă: Ceea ce ești mai cinstită..., iar după Cântarea a 9-a, se pun: Sfânt este Domnul..., Luminânda a 9-a a Învierii, Slavă..., a Mucenicului, glas 2, Și acum..., a Înainte-prăznuirii, glas 3. La Laude, se pun Stihirile pe 8: 4 ale Învierii (din Octoih), ale glasului de rând, și 4 ale Înainte-prăznuirii (din Minei, ultimele două cu stihurile: 1. Pentru aceasta îmi voi aduce aminte de tine din pământul Iordanului și al Ermonului, din muntele cel mic. 2. Văzutu-Te-au apele, Dumnezeule, văzutu-Te-au apele și s-au temut.), Slavă..., Stihira Evangheliei (Voscreasna) a 9-a, Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii, glas 8: Înviat-ai din mormânt..., Ecteniile și Otpustul."
+  ],
+  "vecernieStrana": [
+   "La Vecernia mare (sâmbătă seară), se cântă Fericit bărbatul..., Catisma toată. La Doamne, strigat-am..., se pun Stihirile pe 10: 7 ale Învierii, glas 6, din Octoih, și 3 din Minei (ale Prorocului), Slavă..., a Înainte-prăznuirii, glas 4: O, preaslăvită minune..., Și acum..., Dogmatica, glas 6. Vohod cu cădelnița, Lumină lină..., Prochimenul: Domnul a împărățit... La Litie, stihirile hramului (Rânduiala-model din 7 septembrie, din Tipicul Mare (duminică la Înainte-prăznuire) prevedea și cântarea stihirilor Stihoavnei, iar la Și acum..., a Înainte-prăznuirii (de la Stihoavna Utreniei), dar, după Tipicele grecești, această regulă nu se aplică aici, deoarece la Litie se pun totdeauna stihiri samoglasnice și nu podobnice, atât ca stihiri, cât și la Slavă..., și la Și acum... Or, pe 3 ianuarie nu mai avem nicio samoglasnică rămasă, ci numai podobnice.). La Stihoavnă, se pun Stihirile din Octoih, glas 6, Slavă..., Și acum..., a Înainte-prăznuirii, glas 5: Hristos, Dumnezeul nostru... La binecuvântarea pâinilor: Născătoare de Dumnezeu Fecioară... (de trei ori). Iar, dacă nu se face binecuvântarea pâinilor, punem Troparul Învierii, glas 6, și Troparul Prorocului, Slavă..., al Mucenicului, Și acum..., al Înainte-prăznuirii, glas 4: Gătește-te, Zabuloane..., (caută la Vecernie, pe 2 ianuarie). Ectenia întreită.",
+   "# După Ectenia întreită (Vecernia mare de sâmbătă seara):",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "# Otpustul:",
+   "Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru, pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "# Pavecernița mică:",
+   "Veniți să ne închinăm…",
+   "# Psalmii 50, 69 și 142",
+   "# Doxologia mică și Crezul",
+   "# Aici încep canoanele din Utrenie (mutate aici): Canonul Născătoarei de Dumnezeu (din Octoih, pe glasul de rând) și Canonul sfinților de duminică:",
+   "Canoanele pe 14: al Învierii, cu Irmosul pe 3 (fără al Născătoarei), al Înainte-prăznuirii, pe 3, și două ale Sfinților, pe 8.",
+   "# După canoane:",
+   "Cuvine-se cu adevărat…",
+   "Troparul Învierii.",
+   "Troparul Sfântului zilei.",
+   "Condacul Învierii.",
+   "Aici se pune Condacul Sfântului.",
+   "# Rugăciunile de seară",
+   "# Otpustul cel Mare"
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Învierii (o dată), al Prorocului (o dată), Slavă..., al Mucenicului, Și acum..., al Înainte-prăznuirii. Sedelnele Învierii (din Octoih), Binecuvântările Învierii, Ectenia mică, Ipacoi al glasului, Antifoanele, Prochimenul și Evanghelia a 9-a a Învierii (Ioan 20: 19-31), Învierea lui Hristos văzând..., Psalmul 50, și Stihira Învierii. Catavasiile Praznicului: Adâncul l-a descoperit... După Cântarea a 3-a se pun Condacul și Icosul Înainte-prăznuirii (vezi la 2 ianuarie, după Cântarea a 3-a), Sedealna Prorocului, Slavă..., a Mucenicului, Și acum..., a Înainte-prăznuirii. După Cântarea a 6-a se pun Condacul și Icosul Învierii din Octoih, apoi Sinaxarul din Minei. După Cântarea a 8-a se cântă: Ceea ce ești mai cinstită..., iar după Cântarea a 9-a, se pun: Sfânt este Domnul..., Luminânda a 9-a a Învierii, Slavă..., a Mucenicului, Și acum..., a Înainte-prăznuirii. La Laude, se pun Stihirile pe 8: 4 ale Învierii (din Octoih), ale, și 4 ale Înainte-prăznuirii (din Minei, ultimele două cu stihurile: 1. Pentru aceasta îmi voi aduce aminte de tine din pământul Iordanului și al Ermonului, din muntele cel mic. 2. Văzutu-Te-au apele, Dumnezeule, văzutu-Te-au apele și s-au temut.), Slavă..., Stihira Evangheliei (Voscreasna) a 9-a, Și acum..., Preabinecuvântată ești..., Doxologia mare, Troparul Învierii: Înviat-ai din mormânt..., Ecteniile și Otpustul."
+  ]
+ }
+}

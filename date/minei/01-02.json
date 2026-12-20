@@ -1,0 +1,143 @@
+{
+ "zi": "01-02",
+ "pomeniri": [
+  "Înainte-prăznuirea Botezului Domnului",
+  "Sfântul Ierarh Silvestru, Episcopul Romei",
+  "Sfântul Cuvios Serafim de Sarov"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "rand"
+ },
+ "nascatoare": {
+  "fel": "fara"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Ierarh Silvestru, Episcopul Romei",
+   "glas": 4,
+   "podobie": "",
+   "text": "Îndreptător credinței și chip blândețelor, învățător înfrânârii te-a arătat pe tine, turmei tale, adevărul lucrurilor. Pentru aceasta ai dobândit cu smerenia cele înalte și cu sărăcia cele bogate; Părinte Ierarhe Silvestru, roagă pe Hristos Dumnezeu să mântuiască sufletele noastre.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-ierarh-silvestru-episcopul-romei",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Tropar la Praznicul Înainteprăznuirii Botezului Domnului",
+   "glas": 4,
+   "podobie": "",
+   "text": "Gătește-te Zabuloane, pune-te în rânduială Neftalime. Iordane, râule, oprește-te și săltând primește pe Stăpânul, Cel Ce vine să Se boteze. Bucură-te Adame, împreună cu strămoașa; nu vă ascundeți ca mai înainte în Rai. Că S-a arătat Cel Ce va văzut pe voi goi, ca să vă îmbrace în haina cea dintâi Hristos S-a arătat, vrând să înnoiască toată făptura.",
+   "sursa": "https://doxologia.ro/tropar-la-praznicul-inaintepraznuirii-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Ierarh Silvestru, Episcopul Romei",
+   "glas": 2,
+   "podobie": "Căutând cele de sus…",
+   "text": "De înțelepciunea lui Dumnezeu umplându-ți-se gura, ne-ai lămurit nouă cunoașterea Preasfintei Treimi și necredința tiranilor ai surpat-o, Sfinte Părinte Silvestru, cu puterea cuvintelor tale. Drept aceea, roagă-te Domnului pentru noi.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-ierarh-silvestru-episcopul-romei",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Praznicul Înainteprăznuirii Botezului Domnului",
+   "glas": 4,
+   "podobie": "Arătatu-Te-ai astăzi…",
+   "text": "La apa Iordanului venind astăzi Domnul, a strigat către Ioan: nu te teme a Mă boteza; că am venit să mântuiesc pe Adam cel întâi zidit.",
+   "sursa": "https://doxologia.ro/condac-la-praznicul-inaintepraznuirii-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Serafim de Sarov",
+   "glas": 4,
+   "podobie": "",
+   "text": "Din tinerețe L-ai îndrăgit pe Hristos, fericite, și numai Lui, Unul, ai dorit cu înflăcărare să îi slujești, prin rugãciune neîntreruptă în pustie, nevoindu-te cu inima plină de umilință dobândind iubirea lui Dumnezeu și arătându-te ales al Maicii Domnului. Pentru aceasta ne rugăm ție: Mântuiește-ne pre noi cu rugăciunile tale, preacuvioase Serafime, Părintele nostru.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-serafim-de-sarov",
+   "principal": false
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfintei Iuliana din Lazarevo",
+   "glas": 4,
+   "podobie": "",
+   "text": "Luminată fiind de harul dumnezeiesc, și după moarte ne descoperi strălucirea vieții tale; mir tămăduitor cu bun miros izvorăști pentru bolnavii care se apropie cu credință de racla cu sfintele tale moaște. O, cinstită maică Iuliana, roagă-L pe Hristos Dumnezeul nostru să mântuiască sufletele noastre.",
+   "sursa": "https://doxologia.ro/troparul-sfintei-iuliana-din-lazarevo",
+   "principal": false
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Serafim de Sarov",
+   "glas": 2,
+   "podobie": "",
+   "text": "Frumusețea lumii și cele trecătoare lăsând, preacuvioase, te-ai sălășluit în Mânăstirea Sarovului și acolo, îngerește viețuind, multora le-ai fost cale spre mântuire. Pentru aceasta și Hristos te-a preaslăvit pe tine, Părinte Serafime, îmbogățindu-te cu darul tămăduirilor și al minunilor. Drept aceea îți cântăm ție: Bucură-te, preacuvioase Serafime, Părintele nostru.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-serafim-de-sarov",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernie (vineri seara), după Psalmul 103 nu se pune Catismă. La Doamne, strigat-am..., se pun 6 Stihiri din Minei: 3 ale Înainte-prăznuirii, glas 4, și 3 ale Ierarhului, glas 8, Slavă..., Și acum..., a Înainte-prăznuirii (Adică nu se cântă Dogmatica glasului care se încheie, fiind perioadă specială, potrivit îndrumării din Tipicul Mare, de la 20 decembrie, care se referă și la Înainte-prăznuirea Botezului Domnului.), glas 6: Hristos-Adevărul vine la Iordan... Apoi: Lumină lină... citit, Prochimenul zilei, Învrednicește-ne, Doamne..., Ectenia cererilor și plecarea capetelor. Stihoavna toată din Minei, a Înainte-prăznuirii. Acum slobozește..., Sfinte Dumnezeule..., Preasfântă Treime... După Tatăl nostru..., Troparul Sfântului Silvestru, glas 4: Îndreptător credinței..., Slavă..., Și acum..., al Înainte-prăznuirii, glas 4: Gătește-te, Zabuloane..., Ectenia întreită și Otpustul mare: Hristos, adevăratul nostru Dumnezeu..."
+  ],
+  "utrenie": [
+   "La Utrenie (sâmbătă dimineața), după cei șase Psalmi, la Dumnezeu este Domnul..., Troparul Înainte-prăznuirii (de două ori), Slavă..., al Sfântului Silvestru, Și acum..., iar al Înainte-prăznuirii; obișnuitele Catisme și Sedelnele Înainte-prăznuirii, din Minei; apoi Psalmul 50. Canoanele pe 12: al Înainte-prăznuirii, cu Irmosul pe 8 (Irmoasele se pun de câte două ori, iar Troparele pe 6) și al Sfântului pe 4. După Cântarea a 3-a, Condacul și Icosul Înainte-prăznuirii, Sedealna Sfântului, Slavă..., Și acum..., a Înainte-prăznuirii. După Cântarea a 6-a, Condacul și Icosul Sfântului, apoi Sinaxarul. După Cântarea a 9-a, Luminânda Înainte-prăznuirii, glas 2, Slavă..., Și acum..., alta, asemenea. La Laude punem 4 Stihiri din Minei, glas 6, podobia: Îngereștile puteri..., Slavă..., asemenea, Și acum..., asemenea. Doxologia zilelor de rând (citită); Ectenia cererilor. Stihoavna toată din Minei. Bine este a ne mărturisi... După Tatăl nostru..., Troparul Sfântului Silvestru, Slavă..., Și acum..., al Înainte-prăznuirii, Ectenia întreită și Otpustul mare."
+  ],
+  "vecernieStrana": [
+   "La Vecernie (vineri seara), după Psalmul 103 nu se pune Catismă. La Doamne, strigat-am..., se pun 6 Stihiri din Minei: 3 ale Înainte-prăznuirii, glas 4, și 3 ale Ierarhului, glas 8, Slavă..., Și acum..., a Înainte-prăznuirii (Adică nu se cântă Dogmatica glasului care se încheie, fiind perioadă specială, potrivit îndrumării din Tipicul Mare, de la 20 decembrie, care se referă și la Înainte-prăznuirea Botezului Domnului.), glas 6: Hristos-Adevărul vine la Iordan... Apoi: Lumină lină... citit, Prochimenul zilei, Învrednicește-ne, Doamne..., Ectenia cererilor și plecarea capetelor. Stihoavna toată din Minei, a Înainte-prăznuirii. Acum slobozește..., Sfinte Dumnezeule..., Preasfântă Treime... După Tatăl nostru..., Troparul Sfântului Silvestru, glas 4: Îndreptător credinței..., Slavă..., Și acum..., al Înainte-prăznuirii, glas 4: Gătește-te, Zabuloane..., Ectenia întreită.",
+   "# După Ectenia întreită:",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "Hristos, Adevăratul Dumnezeul nostru (duminica se începe cu: „Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru…”), pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Veniți să ne închinăm…",
+   "# Psalmul 50",
+   "# Pavecernița mică, până la „Cred într-Unul Dumnezeu…”",
+   "# Aici încep canoanele din Utrenie (mutate aici):",
+   "Canoanele pe 12: al Înainte-prăznuirii, cu Irmosul pe 8 (Irmoasele se pun de câte două ori, iar Troparele pe 6) și al Sfântului pe 4.",
+   "# După canoane ne întoarcem la Pavecernița mică și continuăm de unde am rămas:",
+   "Cuvine-se cu adevărat…",
+   "Sfinte Dumnezeule…",
+   "Preasfântă Treime…",
+   "Tatăl nostru…",
+   "Troparul Sfântului zilei.",
+   "# Din nou la Pavecernița mică (vinerea diferit):",
+   "Dumnezeul părinților noștri, Care faci pururea cu noi după blândețile Tale, nu depărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace ocârmuiește viața noastră.",
+   "Cu sângiurile mucenicilor Tăi celor din toată lumea, ca și cu o porfiră și vison Biserica Ta fiind împodobită, printr-înșii strigă către Tine, Hristoase Dumnezeule: Poporului Tău trimite-i îndurările Tale, pace obștii Tale dăruiește și sufletelor noastre mare milă.",
+   "Slavă…",
+   "Cu sfinții odihnește, Hristoase, sufletele adormiților robilor Tăi, unde nu este durere, nici întristare, nici suspin, ci viață fără de sfârșit.",
+   "Și acum…",
+   "Pentru rugăciunile tuturor sfinților, Doamne, și ale Născătoarei de Dumnezeu, pacea Ta dă-ne-o nouă și ne miluiește pe noi, ca un Îndurat.",
+   "Aici se pune Condacul Sfântului.",
+   "# Sărim la pagina 32 (Miezonoptica zilelor de rând):",
+   "Doamne, miluiește (de 40 de ori).",
+   "Cel ce în toată vremea…",
+   "Doamne, miluiește (de trei ori). Slavă… Și acum…",
+   "Ceea ce ești mai cinstită…",
+   "Întru numele Domnului, binecuvântează, Părinte!",
+   "Dumnezeule, milostivește-Te…",
+   "# Sărim la Pavecernița mare (pagina 187):",
+   "# Rugăciune de cerere către Preasfânta Născătoare de Dumnezeu:",
+   "Nepătată, neîntinată…",
+   "# Rugăciune către Domnul nostru Iisus Hristos:",
+   "Și ne dă nouă…",
+   "# Rugăciunea Sfântului Ioanichie:",
+   "Nădejdea mea este Tatăl…",
+   "Toată nădejdea mea…",
+   "# Sărim la sfârșitul Miezonopticii zilelor de rând (pagina 38):",
+   "Miluiește-ne pe noi…",
+   "# Până la sfârșit:",
+   "Ectenia, otpustul mic, ectenia."
+  ],
+  "utrenieStrana": [
+   "după cei șase Psalmi, la Dumnezeu este Domnul..., Troparul Înainte-prăznuirii (de două ori), Slavă..., al Sfântului Silvestru, Și acum..., iar al Înainte-prăznuirii; obișnuitele Catisme și Sedelnele Înainte-prăznuirii, din Minei; apoi Psalmul 50. După Cântarea a 3-a, Condacul și Icosul Înainte-prăznuirii, Sedealna Sfântului, Slavă..., Și acum..., a Înainte-prăznuirii. După Cântarea a 6-a, Condacul și Icosul Sfântului, apoi Sinaxarul. După Cântarea a 9-a, Luminânda Înainte-prăznuirii, Slavă..., Și acum..., alta, asemenea. La Laude punem 4 Stihiri din Minei, podobia: Îngereștile puteri..., Slavă..., asemenea, Și acum..., asemenea. Doxologia zilelor de rând (citită); Ectenia cererilor. Stihoavna toată din Minei. Bine este a ne mărturisi... După Tatăl nostru..., Troparul Sfântului Silvestru, Slavă..., Și acum..., al Înainte-prăznuirii, Ectenia întreită și Otpustul mare."
+  ]
+ }
+}

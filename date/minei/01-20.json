@@ -1,0 +1,101 @@
+{
+ "zi": "01-20",
+ "pomeniri": [
+  "✝) Sfântul Cuvios Eftimie cel Mare",
+  "✝ Sfinții Mucenici In, Pin și Rim",
+  "Sfântul Mucenic Eusebiu"
+ ],
+ "cruce": "neagra",
+ "slujba": {
+  "fel": "polieleu"
+ },
+ "nascatoare": {
+  "glas": 1,
+  "fel": "inviere"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Cuvios Eftimie cel Mare",
+   "glas": 4,
+   "podobie": "",
+   "text": "Veselește-te pustiu care nu rodeai, bucură-te ceea ce nu aveai durere; că bărbatul doririlor Duhului ți-a înmulțit ție fii, sădindu-i cu dreapta cinstire de Dumnezeu și hrănindu-i cu înfrânarea, spre împlinirea faptelor bune. Cu ale cărui rugăciuni, Hristoase Dumnezeule, mântuiește sufletele noastre.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-cuvios-eftimie-cel-mare",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Cuvios Eftimie cel Mare",
+   "glas": 8,
+   "podobie": "Ca niște pârgă a firii…",
+   "text": "Întru cinstita nașterea ta, făptura a aflat veselie; și întru Dumnezeiasca pomenirea ta, cuvioase, bucurie a primit de pe urma multelor tale minuni; din care dai destul și sufletelor noastre și ne curățește de spurcăciunea păcatelor, ca să cântăm: Aliluia.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-cuvios-eftimie-cel-mare",
+   "principal": true
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernia mică (marți seara), se pun Stihirile din Minei ale Cuviosului.",
+   "La Vecernia mare (marți seara), se cântă Fericit bărbatul..., starea întâi. La Doamne, strigat-am..., se pun Stihirile pe 8: 5 ale Cuviosului, din Minei (primele sunt pe glas 1) și 3 ale Mucenicilor, Slavă..., a Cuviosului, glas 3 (sau a Mucenicilor), Și acum..., Dogmatica pe glasul Slavei. Vohod, Lumină lină..., Prochimenul zilei și 3 Paremii (2 ale Cuviosului și 1 a Mucenicilor). La Litie: Stihirile Cuviosului și ale Mucenicilor, Slavă..., a Cuviosului, Și acum..., din Slujba Cuviosului. La Stihoavnă se pun Stihirile Mucenicilor și Slava lor. La binecuvântarea pâinilor: Troparul Cuviosului, Troparul Mucenicilor și Născătoare de Dumnezeu, Fecioară... (o dată). Dacă nu se face binecuvântarea pâinilor, se pun: Troparul Cuviosului, glas 4, Slavă..., al Mucenicilor, glas 1, Și acum..., al Născătoarei de Dumnezeu – al Învierii, glas 1."
+  ],
+  "utrenie": [
+   "La Utrenie (miercuri dimineața), la Dumnezeu este Domnul..., se cântă Troparul Cuviosului, glas 4 (de două ori), Slavă..., al Mucenicilor, glas 1, Și acum..., al Născătoarei de Dumnezeu – al Învierii, glas 1. Sedelnele din Minei, Polieleul (Robii Domnului...), cu Mărimurile Cuviosului și ale Mucenicilor, Ectenia mică, Sedelnele de după Polieleu din ambele Slujbe; Antifonul I al glasului 4, Prochimenul și Evanghelia Cuviosului (Matei 11: 27-30) sau, dacă va socoti cel mai mare, a Mucenicilor (Luca 21: 12-19, marți în săptămâna a 29-a după Rusalii). Psalmul 50, și Stihira Sfântului (sau a Mucenicilor, dacă s-a citit Evanghelia lor). Canoanele pe 14: al Născătoarei, cu Irmosul, pe 4 (cel din 27 ianuarie din Minei, ori cel de rând din Bogorodicină, dacă nu s-a citit la Pavecerniță), apoi un Canon al Cuviosului pe 6 și Canonul Mucenicilor pe 4. Catavasiile Întâmpinării: Pământul cel roditor de adâncime... Cat. 1+3 … După Cântarea a 3-a, se pun Condacul și Icosul Mucenicilor, Sedealna Cuviosului, Slavă..., a Mucenicilor, Și acum..., a Născătoarei. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Cuviosului, apoi Sinaxarul. După Cântarea a 8-a, cântăm: Ceea ce ești mai cinstită... Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a se pun Luminândele: a Cuviosului, glas 2, Slavă..., a Mucenicilor, glas 3, Și acum..., a Născătoarei, asemenea. La Laude, se pun Stihirile pe 6: 3 ale Cuviosului, glas 8, și 3 ale Mucenicilor, Slavă..., a Cuviosului, glas 8: Mulțimile călugărilor..., Și acum..., Stăpână, primește..., Doxologia mare, Troparul Cuviosului, glas 4, Slavă..., al Mucenicilor, glas 1, Și acum..., al Născătoarei – al Învierii, același glas; Ecteniile și Otpustul mare."
+  ],
+  "vecernieStrana": [
+   "La Vecernia mică (marți seara), se pun Stihirile din Minei ale Cuviosului.",
+   "La Vecernia mare (marți seara), se cântă Fericit bărbatul..., starea întâi. La Doamne, strigat-am..., se pun Stihirile pe 8: 5 ale Cuviosului, din Minei (primele sunt pe glas 1) și 3 ale Mucenicilor, Slavă..., a Cuviosului, glas 3 (sau a Mucenicilor), Și acum..., Dogmatica pe glasul Slavei. Vohod, Lumină lină..., Prochimenul zilei și 3 Paremii (2 ale Cuviosului și 1 a Mucenicilor). La Litie: Stihirile Cuviosului și ale Mucenicilor, Slavă..., a Cuviosului, Și acum..., din Slujba Cuviosului. La Stihoavnă se pun Stihirile Mucenicilor și Slava lor. La binecuvântarea pâinilor: Troparul Cuviosului, Troparul Mucenicilor și Născătoare de Dumnezeu, Fecioară... (o dată). Dacă nu se face binecuvântarea pâinilor, se pun: Troparul Cuviosului, glas 4, Slavă..., al Mucenicilor, glas 1, Și acum..., al Născătoarei de Dumnezeu – al Învierii, glas 1.",
+   "# După Ectenia întreită:",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "Hristos, Adevăratul Dumnezeul nostru (duminica se începe cu: „Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru…”), pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Veniți să ne închinăm…",
+   "# Psalmul 50",
+   "# Pavecernița mică, până la „Cred într-Unul Dumnezeu…”",
+   "# Aici încep canoanele din Utrenie (mutate aici):",
+   "Canoanele pe 14: al Născătoarei, cu Irmosul, pe 4 (cel din 27 ianuarie din Minei, ori cel de rând din Bogorodicină, dacă nu s-a citit la Pavecerniță), apoi un Canon al Cuviosului pe 6 și Canonul Mucenicilor pe 4.",
+   "# După canoane ne întoarcem la Pavecernița mică și continuăm de unde am rămas:",
+   "Cuvine-se cu adevărat…",
+   "Sfinte Dumnezeule…",
+   "Preasfântă Treime…",
+   "Tatăl nostru…",
+   "Troparul Sfântului zilei.",
+   "# Din nou la Pavecernița mică (vinerea diferit):",
+   "Dumnezeul părinților noștri, Care faci pururea cu noi după blândețile Tale, nu depărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace ocârmuiește viața noastră.",
+   "Cu sângiurile mucenicilor Tăi celor din toată lumea, ca și cu o porfiră și vison Biserica Ta fiind împodobită, printr-înșii strigă către Tine, Hristoase Dumnezeule: Poporului Tău trimite-i îndurările Tale, pace obștii Tale dăruiește și sufletelor noastre mare milă.",
+   "Slavă…",
+   "Cu sfinții odihnește, Hristoase, sufletele adormiților robilor Tăi, unde nu este durere, nici întristare, nici suspin, ci viață fără de sfârșit.",
+   "Și acum…",
+   "Pentru rugăciunile tuturor sfinților, Doamne, și ale Născătoarei de Dumnezeu, pacea Ta dă-ne-o nouă și ne miluiește pe noi, ca un Îndurat.",
+   "Aici se pune Condacul Sfântului.",
+   "# Sărim la pagina 32 (Miezonoptica zilelor de rând):",
+   "Doamne, miluiește (de 40 de ori).",
+   "Cel ce în toată vremea…",
+   "Doamne, miluiește (de trei ori). Slavă… Și acum…",
+   "Ceea ce ești mai cinstită…",
+   "Întru numele Domnului, binecuvântează, Părinte!",
+   "Dumnezeule, milostivește-Te…",
+   "# Sărim la Pavecernița mare (pagina 187):",
+   "# Rugăciune de cerere către Preasfânta Născătoare de Dumnezeu:",
+   "Nepătată, neîntinată…",
+   "# Rugăciune către Domnul nostru Iisus Hristos:",
+   "Și ne dă nouă…",
+   "# Rugăciunea Sfântului Ioanichie:",
+   "Nădejdea mea este Tatăl…",
+   "Toată nădejdea mea…",
+   "# Sărim la sfârșitul Miezonopticii zilelor de rând (pagina 38):",
+   "Miluiește-ne pe noi…",
+   "# Până la sfârșit:",
+   "Ectenia, otpustul mic, ectenia."
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Cuviosului, Slavă..., al Mucenicilor, Și acum..., al Născătoarei de Dumnezeu – al Învierii. Sedelnele din Minei, Polieleul (Robii Domnului...), cu Mărimurile Cuviosului și ale Mucenicilor, Ectenia mică, Sedelnele de după Polieleu din ambele Slujbe; Antifonul I, Prochimenul și Evanghelia Cuviosului (Matei 11: 27-30) sau, dacă va socoti cel mai mare, a Mucenicilor (Luca 21: 12-19, marți în săptămâna a 29-a după Rusalii). Psalmul 50, și Stihira Sfântului (sau a Mucenicilor, dacă s-a citit Evanghelia lor). Catavasiile Întâmpinării: Pământul cel roditor de adâncime... Cat. 1+3 … După Cântarea a 3-a, se pun Condacul și Icosul Mucenicilor, Sedealna Cuviosului, Slavă..., a Mucenicilor, Și acum..., a Născătoarei. Cat. 4+5+6 … După Cântarea a 6-a, se pun Condacul și Icosul Cuviosului, apoi Sinaxarul. După Cântarea a 8-a, cântăm: Ceea ce ești mai cinstită... Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a se pun Luminândele: a Cuviosului, Slavă..., a Mucenicilor, Și acum..., a Născătoarei, asemenea. La Laude, se pun Stihirile pe 6: 3 ale Cuviosului, și 3 ale Mucenicilor, Slavă..., a Cuviosului: Mulțimile călugărilor..., Și acum..., Stăpână, primește..., Doxologia mare, Troparul Cuviosului, Slavă..., al Mucenicilor, Și acum..., al Născătoarei – al Învierii, același glas; Ecteniile și Otpustul mare."
+  ]
+ }
+}

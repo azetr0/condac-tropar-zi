@@ -1,0 +1,105 @@
+{
+ "zi": "01-19",
+ "pomeniri": [
+  "Sfântul Cuvios Macarie cel Mare",
+  "Sfântul Cuvios Macarie Alexandrinul",
+  "Sfântul Ierarh Marcu al Efesului",
+  "Sfânta Muceniță Eufrasia"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "rand"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfântului Cuvios Macarie Egipteanul",
+   "glas": 1,
+   "podobie": "",
+   "text": "Locuitor pustiului, înger în trup și de minuni făcător te-ai arătat, purtătorule de Dumnezeu, Părintele nostru Macarie. Cu postul, cu privegherea și prin rugăciune primind daruri cerești, tămăduiești pe cei bolnavi și sufletele celor ce aleargă la tine cu credință. Slavă Celui Ce ți-a dat ție putere; Slavă Celui Ce te-a încununat pe tine; Slavă Celui Ce lucrează prin tine tuturor tămăduiri.",
+   "sursa": "https://doxologia.ro/troparul-sfantului-cuvios-macarie-egipteanul",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Cuvios Macarie Egipteanul",
+   "glas": 1,
+   "podobie": "Ceata îngerească…",
+   "text": "Viață fericită ducând în lume, te-ai învrednicit a te sălășlui în pământul celor blânzi, împreună cu cetele fericiților, Sfinte Macarie, purtătorule de Dumnezeu; și locuind în pustiu, ca într-o cetate, ai primit de la Dumnezeu harul minunilor. Pentru aceasta te cinstim.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-cuvios-macarie-egipteanul",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condacul Sfântului Cuvios Macarie Alexandrinul",
+   "glas": 4,
+   "podobie": "Arătatu-Te-ai astăzi…",
+   "text": "În casa înfrânării Domnul te-a așezat, cu adevărat, ca pe o stea nerătăcitoare, luminând marginile, părinte al părinților, Sfinte Macarie, Preacuvioase.",
+   "sursa": "https://doxologia.ro/condacul-sfantului-cuvios-macarie-alexandrinul",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "La Vecernie (luni seara), se pune Catisma de rând. La Doamne, strigat-am..., se pun Stihirile din Minei, pe 6 (După Tipicul Mare, Sfântul Macarie are slujba pe 6, așa cum se arată și la Canoane. Deci indicația de la începutul Vecerniei din unele ediții ale Mineiului, potrivit căreia se pun și stihiri din Octoih la Doamne strigat-am..., este greșită.), glas 4, Slavă..., a Cuviosului, glas 8: Bucură-te, Egiptule..., Și acum..., a Născătoarei de Dumnezeu, din Minei. La Stihoavnă, se pun Stihirile din Octoih, glas 8, Slavă..., a Cuviosului, glas 6: Cuvioase Părinte..., Și acum..., a Născătoarei de Dumnezeu, același glas (lipsește din Minei), podobie: Toată nădejdea...: Bucură-te, Stăpână, făclie întru tot luminoasă, mai strălucitoare decât razele soarelui! Bucură-te, Doamnă fără prihană, dezlegarea vechiului blestem, nădejdea celor deznădăjduiți și chemarea din nou a neamului nostru! Bucură-te, palat preastrălucit al Împăratului tuturor și munte bineroditor din care a venit Răscumpărătorul! Bucură-te, sfeșnic dumnezeiesc și frumos al lui Dumnezeu-Cuvântul! Bucură-te, candelă cu totul luminoasă! Bucură-te, tron de foc! După: Acum slobozește..., Troparul Cuviosului, glas 1, Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului: glas 1, luni seara, la Vecernie), Ectenia întreită și Otpustul mare."
+  ],
+  "utrenie": [
+   "La Utrenie (marți dimineața), la Dumnezeu este Domnul..., se cântă Troparul Cuviosului (de două ori), Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului). După obișnuitele Catisme, se pun Sedelnele din Octoih; Psalmul 50. Canoanele pe 14: amândouă Canoanele din Octoih, pe 8 (fără Troparele martirice), și Canonul Sfântului, pe 6. Cat. 1+3 … După Cântarea a 3-a, se pune Condacul Sfântului, apoi Sedealna Sfântului (de două ori), Slavă..., Și acum..., a Născătoarei de Dumnezeu. Cat. 4+5+6 … După Cântarea a 6-a, se pune Condacul Sfântului, apoi Icosul și Sinaxarul. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Luminânda zilei din Octoih sau Ceaslov, Slavă..., a Cuviosului, glas 3, Și acum..., a Născătoarei de Dumnezeu, asemenea, tot din Minei. La Stihoavnă, se pun Stihirile din Octoih, Slavă..., a Sfântului, glas 4, Și acum..., a Născătoarei, din Minei. După: Bine este a ne mărturisi Domnului..., Troparul Sfântului, Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului: glas 1, marți dimineața, la sfârșitul Utreniei), Ectenia și Otpustul."
+  ],
+  "vecernieStrana": [
+   "La Vecernie (luni seara), se pune Catisma de rând. La Doamne, strigat-am..., se pun Stihirile din Minei, pe 6 (După Tipicul Mare, Sfântul Macarie are slujba pe 6, așa cum se arată și la Canoane. Deci indicația de la începutul Vecerniei din unele ediții ale Mineiului, potrivit căreia se pun și stihiri din Octoih la Doamne strigat-am..., este greșită.), glas 4, Slavă..., a Cuviosului, glas 8: Bucură-te, Egiptule..., Și acum..., a Născătoarei de Dumnezeu, din Minei. La Stihoavnă, se pun Stihirile din Octoih, glas 8, Slavă..., a Cuviosului, glas 6: Cuvioase Părinte..., Și acum..., a Născătoarei de Dumnezeu, același glas (lipsește din Minei), podobie: Toată nădejdea...: Bucură-te, Stăpână, făclie întru tot luminoasă, mai strălucitoare decât razele soarelui! Bucură-te, Doamnă fără prihană, dezlegarea vechiului blestem, nădejdea celor deznădăjduiți și chemarea din nou a neamului nostru! Bucură-te, palat preastrălucit al Împăratului tuturor și munte bineroditor din care a venit Răscumpărătorul! Bucură-te, sfeșnic dumnezeiesc și frumos al lui Dumnezeu-Cuvântul! Bucură-te, candelă cu totul luminoasă! Bucură-te, tron de foc! După: Acum slobozește..., Troparul Cuviosului, glas 1, Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului: glas 1, luni seara, la Vecernie), Ectenia întreită.",
+   "# După Ectenia întreită:",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "Hristos, Adevăratul Dumnezeul nostru (duminica se începe cu: „Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru…”), pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Veniți să ne închinăm…",
+   "# Psalmul 50",
+   "# Pavecernița mică, până la „Cred într-Unul Dumnezeu…”",
+   "# Aici încep canoanele din Utrenie (mutate aici):",
+   "Canoanele pe 14: amândouă Canoanele din Octoih, pe 8 (fără Troparele martirice), și Canonul Sfântului, pe 6.",
+   "# După canoane ne întoarcem la Pavecernița mică și continuăm de unde am rămas:",
+   "Cuvine-se cu adevărat…",
+   "Sfinte Dumnezeule…",
+   "Preasfântă Treime…",
+   "Tatăl nostru…",
+   "Troparul Sfântului zilei.",
+   "# Din nou la Pavecernița mică (vinerea diferit):",
+   "Dumnezeul părinților noștri, Care faci pururea cu noi după blândețile Tale, nu depărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace ocârmuiește viața noastră.",
+   "Cu sângiurile mucenicilor Tăi celor din toată lumea, ca și cu o porfiră și vison Biserica Ta fiind împodobită, printr-înșii strigă către Tine, Hristoase Dumnezeule: Poporului Tău trimite-i îndurările Tale, pace obștii Tale dăruiește și sufletelor noastre mare milă.",
+   "Slavă…",
+   "Cu sfinții odihnește, Hristoase, sufletele adormiților robilor Tăi, unde nu este durere, nici întristare, nici suspin, ci viață fără de sfârșit.",
+   "Și acum…",
+   "Pentru rugăciunile tuturor sfinților, Doamne, și ale Născătoarei de Dumnezeu, pacea Ta dă-ne-o nouă și ne miluiește pe noi, ca un Îndurat.",
+   "Aici se pune Condacul Sfântului.",
+   "# Sărim la pagina 32 (Miezonoptica zilelor de rând):",
+   "Doamne, miluiește (de 40 de ori).",
+   "Cel ce în toată vremea…",
+   "Doamne, miluiește (de trei ori). Slavă… Și acum…",
+   "Ceea ce ești mai cinstită…",
+   "Întru numele Domnului, binecuvântează, Părinte!",
+   "Dumnezeule, milostivește-Te…",
+   "# Sărim la Pavecernița mare (pagina 187):",
+   "# Rugăciune de cerere către Preasfânta Născătoare de Dumnezeu:",
+   "Nepătată, neîntinată…",
+   "# Rugăciune către Domnul nostru Iisus Hristos:",
+   "Și ne dă nouă…",
+   "# Rugăciunea Sfântului Ioanichie:",
+   "Nădejdea mea este Tatăl…",
+   "Toată nădejdea mea…",
+   "# Sărim la sfârșitul Miezonopticii zilelor de rând (pagina 38):",
+   "Miluiește-ne pe noi…",
+   "# Până la sfârșit:",
+   "Ectenia, otpustul mic, ectenia."
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., se cântă Troparul Cuviosului (de două ori), Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului). După obișnuitele Catisme, se pun Sedelnele din Octoih; Psalmul 50. Cat. 1+3 … După Cântarea a 3-a, se pune Condacul Sfântului, apoi Sedealna Sfântului (de două ori), Slavă..., Și acum..., a Născătoarei de Dumnezeu. Cat. 4+5+6 … După Cântarea a 6-a, se pune Condacul Sfântului, apoi Icosul și Sinaxarul. Cat. 7 … Să lăudăm … Cat. 8 … Pe Născătoarea … Ceea ce ești … Cat. 9 … Cuvine-se … După Cântarea a 9-a, se pune Luminânda zilei din Octoih sau Ceaslov, Slavă..., a Cuviosului, Și acum..., a Născătoarei de Dumnezeu, asemenea, tot din Minei. La Stihoavnă, se pun Stihirile din Octoih, Slavă..., a Sfântului, Și acum..., a Născătoarei, din Minei. După: Bine este a ne mărturisi Domnului..., Troparul Sfântului, Slavă..., Și acum..., al Născătoarei de Dumnezeu (de la sfârșitul Mineiului:, marți dimineața, la sfârșitul Utreniei), Ectenia și Otpustul."
+  ]
+ }
+}

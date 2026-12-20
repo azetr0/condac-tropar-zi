@@ -1,0 +1,128 @@
+{
+ "zi": "01-14",
+ "pomeniri": [
+  "Odovania praznicului Botezului Domnului",
+  "Sfinții Cuvioși Mucenici din Sinai și Rait",
+  "Sfânta Nina, luminătoarea Georgiei"
+ ],
+ "cruce": null,
+ "slujba": {
+  "fel": "doxologie"
+ },
+ "nascatoare": {
+  "fel": "fara"
+ },
+ "imne": [
+  {
+   "tip": "tropar",
+   "titlu": "Tropar la Praznicul Botezului Domnului",
+   "glas": 1,
+   "podobie": "",
+   "text": "În Iordan botezându-Te Tu, Doamne, închinarea Treimii S-a arătat. Că glasul Părintelui a mărturisit Ție, Fiu iubit pe Tine numindu-Te; și Duhul, în chip de porumbel, a adeverit întărirea Cuvântului, Cel ce Te-ai arătat, Hristoase Dumnezeule și lumea ai luminat, slavă Ție.",
+   "sursa": "https://doxologia.ro/tropar-la-praznicul-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "condac",
+   "titlu": "Condac la Praznicul Botezului Domnului",
+   "glas": 4,
+   "podobie": "",
+   "text": "Arătatu-Te-ai astăzi lumii și Lumina Ta, Doamne, s-a însemnat peste noi, care cu cunoștință Te lăudăm. Venit-ai și Te-ai arătat, Lumina Cea Neapropiată.",
+   "sursa": "https://doxologia.ro/condac-la-praznicul-botezului-domnului",
+   "principal": true
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfintei Nina",
+   "glas": 4,
+   "podobie": "",
+   "text": "Slujitoare a cuvântului dumnezeiesc, cea întocmai cu Apostolii, Nina, lui Andrei cel întâi chemat și altor apostoli în apostolească propovăduire te-ai asemănat, luminătoarea Iviriei și alăută a Duhului Sfânt, roagă-L pe Hristos Dumnezeu să mântuiască sufletele noastre.",
+   "sursa": "https://doxologia.ro/troparul-sfintei-nina",
+   "principal": false
+  },
+  {
+   "tip": "tropar",
+   "titlu": "Troparul Sfinților Cuvioși Mucenici din Sinai și Rait",
+   "glas": 4,
+   "podobie": "",
+   "text": "Dumnezeul părinților noștri Care faci pururea cu noi după blândețile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace îndreptează viața noastră.",
+   "sursa": "https://doxologia.ro/troparul-sfintilor-cuviosi-mucenici-din-sinai-rait",
+   "principal": false
+  }
+ ],
+ "verificat": true,
+ "tipic": {
+  "an": 2027,
+  "vecernie": [
+   "Slujba Sfinților Cuvioși Mucenici s-a cântat ieri, iar în această zi se săvârșește Odovania Praznicului Bobotezei, cântând Slujba Praznicului, dar nu cu Polieleu, ci cu Doxologie mare.",
+   "La Vecernie (miercuri seara), după Psalmul 103, Catisma de rând. La Doamne, strigat-am..., punem Stihirile Praznicului (din 6 ianuarie), pe 6, glas 2, Slavă..., Și acum..., a Praznicului glas 2: Plecatu-Ți-ai creștetul... (fără Vohod). Prochimenul zilei (fără Paremii). Stihoavna toată a Praznicului. După Tatăl nostru..., Troparul Praznicului (o dată), Ectenia întreită, apoi Otpustul mare: Cel ce în Iordan, de la Ioan..."
+  ],
+  "utrenie": [
+   "La Utrenie (joi dimineața), la Dumnezeu este Domnul..., Troparul Praznicului (de trei ori). După prima Catismă, Ectenie mică, primul rând de Sedelne al Praznicului. După a doua Catismă, Ectenie mică, Sedealna a doua a Praznicului, Slavă..., Și acum..., Sedealna „după Polieleu” din 6 ianuarie, apoi Psalmul 50. Canoanele Praznicului pe 14: cel dintâi, cu Irmosul, pe 8, și al doilea, cu Irmosul, pe 6. Catavasii: Adâncul l-a descoperit... La Cântarea a 9-a, nu cântăm: Ceea ce ești mai cinstită..., ci Troparele Cântării a 9-a cu stihurile lor, ca în ziua Praznicului. Luminânda (de două ori) și Laudele Praznicului pe 6, Doxologia mare, Troparul Praznicului, Ecteniile și Otpustul mare.",
+   "Se cuvine a ști:",
+   "• Din această zi, după Tipicul mare, încep a se citi câte trei Catisme la Utrenie și câte trei rânduri de Sedelne din Octoih, iar la Vecernie se pune Catisma a 18-a, afară de zilele cu Doxologie mare (în practică, în afară de perioada Triodului, la cele mai multe mănăstiri și catedrale se păstrează tot anul rânduiala citirii a două Catisme la Utrenie și a uneia la Vecernie).",
+   "• Începând tot de astăzi, se zic la Utrenie și Cântările lui Moise: Domnului să cântăm...",
+   "• Începând din această zi, se citesc și Mijloceasurile, acolo unde este obiceiul, de asemenea și Canoanele de rugăciune ale Născătoarei de Dumnezeu la Pavecerniță (din Bogorodicină sau Teotocar) și cele două Canoane din Octoih de la Utrenie.",
+   "• De asemenea, de astăzi înainte, se cântă în zilele cu Doxologie mare, Catavasiile: Pământul cel roditor de adâncime..., până la Odovania Praznicului Întâmpinării Domnului (9 februarie)."
+  ],
+  "vecernieStrana": [
+   "Slujba Sfinților Cuvioși Mucenici s-a cântat ieri, iar în această zi se săvârșește Odovania Praznicului Bobotezei, cântând Slujba Praznicului, dar nu cu Polieleu, ci cu Doxologie mare.",
+   "La Vecernie (miercuri seara), după Psalmul 103, Catisma de rând. La Doamne, strigat-am..., punem Stihirile Praznicului (din 6 ianuarie), pe 6, glas 2, Slavă..., Și acum..., a Praznicului glas 2: Plecatu-Ți-ai creștetul... (fără Vohod). Prochimenul zilei (fără Paremii). Stihoavna toată a Praznicului. După Tatăl nostru..., Troparul Praznicului (o dată), Ectenia întreită.",
+   "# După Ectenia întreită:",
+   "Înțelepciune. Binecuvântează. Cel ce este binecuvântat, Hristos Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Întărește, Dumnezeule, sfânta și dreapta credință a dreptmăritorilor creștinilor, și Sfânta Biserică Ta o păzește în veacul veacului.",
+   "Preasfântă Născătoare de Dumnezeu, mântuiește-ne pe noi.",
+   "Ceea ce ești mai cinstită decât heruvimii și mai mărită fără de asemănare decât serafimii, care fără stricăciune pe Dumnezeu Cuvântul ai născut, pe tine, cea cu adevărat Născătoare de Dumnezeu, te mărim.",
+   "Slavă Ție, Hristoase Dumnezeule, nădejdea noastră, slavă Ție!",
+   "Slavă Tatălui și Fiului și Sfântului Duh. Și acum și pururea și în vecii vecilor. Amin. Doamne, miluiește (de trei ori). Întru numele Domnului, Părinte, binecuvântează!",
+   "Hristos, Adevăratul Dumnezeul nostru (duminica se începe cu: „Cel ce a înviat din morți, Hristos, Adevăratul Dumnezeul nostru…”), pentru rugăciunile Preacuratei Maicii Sale, ale Sfinților, măriților și întru tot lăudaților Apostoli, ale Sfântului preaslăvitului Proroc, Înaintemergător și Botezător Ioan și ale Sfântului Cuviosului Pimen cel Mare, ocrotitorii acestei mănăstiri, ale Sfântului (numele sfântului zilei) și pentru ale tuturor sfinților, să ne miluiască și să ne mântuiască pe noi, ca un bun și de oameni iubitor. Amin.",
+   "Binecuvântat este Dumnezeul nostru, totdeauna, acum și pururea și în vecii vecilor. Amin.",
+   "Veniți să ne închinăm…",
+   "# Psalmul 50",
+   "# Pavecernița mică, până la „Cred într-Unul Dumnezeu…”",
+   "# Aici încep canoanele din Utrenie (mutate aici):",
+   "Canoanele Praznicului pe 14: cel dintâi, cu Irmosul, pe 8, și al doilea, cu Irmosul, pe 6.",
+   "# După canoane ne întoarcem la Pavecernița mică și continuăm de unde am rămas:",
+   "Cuvine-se cu adevărat…",
+   "Sfinte Dumnezeule…",
+   "Preasfântă Treime…",
+   "Tatăl nostru…",
+   "Troparul Praznicului.",
+   "# Din nou la Pavecernița mică (vinerea diferit):",
+   "Dumnezeul părinților noștri, Care faci pururea cu noi după blândețile Tale, nu depărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace ocârmuiește viața noastră.",
+   "Cu sângiurile mucenicilor Tăi celor din toată lumea, ca și cu o porfiră și vison Biserica Ta fiind împodobită, printr-înșii strigă către Tine, Hristoase Dumnezeule: Poporului Tău trimite-i îndurările Tale, pace obștii Tale dăruiește și sufletelor noastre mare milă.",
+   "Slavă…",
+   "Cu sfinții odihnește, Hristoase, sufletele adormiților robilor Tăi, unde nu este durere, nici întristare, nici suspin, ci viață fără de sfârșit.",
+   "Și acum…",
+   "Pentru rugăciunile tuturor sfinților, Doamne, și ale Născătoarei de Dumnezeu, pacea Ta dă-ne-o nouă și ne miluiește pe noi, ca un Îndurat.",
+   "Aici se pune Condacul Praznicului.",
+   "# Sărim la pagina 32 (Miezonoptica zilelor de rând):",
+   "Doamne, miluiește (de 40 de ori).",
+   "Cel ce în toată vremea…",
+   "Doamne, miluiește (de trei ori). Slavă… Și acum…",
+   "Ceea ce ești mai cinstită…",
+   "Întru numele Domnului, binecuvântează, Părinte!",
+   "Dumnezeule, milostivește-Te…",
+   "# Sărim la Pavecernița mare (pagina 187):",
+   "# Rugăciune de cerere către Preasfânta Născătoare de Dumnezeu:",
+   "Nepătată, neîntinată…",
+   "# Rugăciune către Domnul nostru Iisus Hristos:",
+   "Și ne dă nouă…",
+   "# Rugăciunea Sfântului Ioanichie:",
+   "Nădejdea mea este Tatăl…",
+   "Toată nădejdea mea…",
+   "# Sărim la sfârșitul Miezonopticii zilelor de rând (pagina 38):",
+   "Miluiește-ne pe noi…",
+   "# Până la sfârșit:",
+   "Ectenia, otpustul mic, ectenia."
+  ],
+  "utrenieStrana": [
+   "Dumnezeu este Domnul..., Troparul Praznicului (de trei ori). După prima Catismă, Ectenie mică, primul rând de Sedelne al Praznicului. După a doua Catismă, Ectenie mică, Sedealna a doua a Praznicului, Slavă..., Și acum..., Sedealna „după Polieleu” din 6 ianuarie, apoi Psalmul 50. Catavasii: Adâncul l-a descoperit... La Cântarea a 9-a, nu cântăm: Ceea ce ești mai cinstită..., ci Troparele Cântării a 9-a cu stihurile lor, ca în ziua Praznicului. Luminânda (de două ori) și Laudele Praznicului pe 6, Doxologia mare, Troparul Praznicului, Ecteniile și Otpustul mare.",
+   "Se cuvine a ști:",
+   "• Din această zi, după Tipicul mare, încep a se citi câte trei Catisme la Utrenie și câte trei rânduri de Sedelne din Octoih, iar la Vecernie se pune Catisma a 18-a, afară de zilele cu Doxologie mare (în practică, în afară de perioada Triodului, la cele mai multe mănăstiri și catedrale se păstrează tot anul rânduiala citirii a două Catisme la Utrenie și a uneia la Vecernie).",
+   "• Începând tot de astăzi, se zic la Utrenie și Cântările lui Moise: Domnului să cântăm...",
+   "• Începând din această zi, se citesc și Mijloceasurile, acolo unde este obiceiul, de asemenea și Canoanele de rugăciune ale Născătoarei de Dumnezeu la Pavecerniță (din Bogorodicină sau Teotocar) și cele două Canoane din Octoih de la Utrenie.",
+   "• De asemenea, de astăzi înainte, se cântă în zilele cu Doxologie mare, Catavasiile: Pământul cel roditor de adâncime..., până la Odovania Praznicului Întâmpinării Domnului (9 februarie)."
+  ]
+ }
+}
